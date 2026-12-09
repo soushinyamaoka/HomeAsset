@@ -7,6 +7,7 @@
       "policy": "appVersion"
     },
     "orientation": "portrait",
+    "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
       "supportsTablet": true,
@@ -21,7 +22,12 @@
       }
     },
     "android": {
-      "package": "com.example.homeasset"
+      "package": "com.example.homeasset",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-foreground.png",
+        "backgroundImage": "./assets/adaptive-background.png",
+        "backgroundColor": "#1565C0"
+      }
     },
     "extra": {
       "apiBaseUrl": "https://homeasset.homehub-tools.dedyn.io",
